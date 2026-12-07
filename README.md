@@ -45,7 +45,7 @@
 | 科目 | 原则说明 |
 |------|----------|
 | 申论 | 见 [`shenlun/README.md ·申论整理原则`](shenlun/README.md) —— 题目/解析/范文三分离、同题异构范文、材料编号等 |
-| 行测 | 见 [`xingce/README.md ·行测整理原则`](xingce/README.md) —— 按五大模块分册、题/解分离、计时训练导向（规划中） |
+| 行测 | 见 [`xingce/README.md ·行测整理原则`](xingce/README.md) —— 题目册 / 答案册两册分离、标题编号对应（规划中） |
 
 ---
 
