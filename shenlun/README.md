@@ -48,7 +48,7 @@
 
 - GitHub 开源素材：[36hxqw/gongkao-zhenti-knowledge](https://github.com/36hxqw/gongkao-zhenti-knowledge)，采用 **MIT License**，版权声明 `Copyright (c) 2025 gongkao-zhenti-knowledge contributors`。
 - 公开网页 / PDF：华图、中公等机构公开页面（详见各文档"附录｜来源与授权说明"）。
-- 本仓库整理、排版、增补部分同样采用 **MIT License**，详见 [LICENSE](LICENSE)。
+- 本仓库整理、排版、增补部分同样采用 **MIT License**，详见 [LICENSE](../LICENSE)。
 
 ---
 
